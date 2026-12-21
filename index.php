@@ -79,6 +79,6 @@ $tagline = htmlspecialchars($config['bot_tagline'], ENT_QUOTES, 'UTF-8');
     </form>
 </main>
 
-<script src="assets/js/chat.js" defer></script>
+<script src="assets/js/bot.js" defer></script>
 </body>
 </html>
